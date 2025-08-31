@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>window Open and Close</title>
+</head>
+<body>
+    <button onclick="open1()">Open</button>
+    <button onclick="close1()">Close</button>
+
+    <script>
+        let w1='';
+        function open1(){
+            // window.open();
+            // url- which you want to open window
+            // path- _blank, _self same as anchor tag in html
+            // size- window size
+            // window.open('url', 'path', 'size');
+            w1=window.open('https://a2zithub.org/', '_blank', 'height=500px, width=500px');
+        }
+        function close1(){
+            // window.close();
+            // wrong 
+            // window.close(w1);
+            // right
+            w1.close();
+        }
+    </script>
+</body>
+</html>

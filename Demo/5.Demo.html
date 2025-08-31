@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorwithnavbar</title>
+    <style>
+        .demo{
+            height: 150px;
+            width: 100%;
+            float: left;
+            background-color: blue;
+        }
+        button{
+            height: 80px;
+            width: 170px;
+            margin: 40px;
+            background-color: black;
+            color: white;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo">
+
+    <button id="demo1" onclick="clicked()" onmouseout="ok()">Home</button>
+    <button id="demo2" onclick="clicked1()" onmouseout="ok1()">About</button>
+    <button id="demo3" onclick="clicked2()" onmouseout="ok2()">Services</button>
+    <button id="demo4" onclick="clicked3()" onmouseout="ok3()">Blog</button>
+    <button id="demo5" onclick="clicked4()" onmouseout="ok4()">Contact</button>
+    <button id="demo6" onclick="clicked5()" onmouseout="ok5()">Product</button>
+
+    </div>
+    <script>
+        function clicked(){
+            document.getElementById('demo1').style='color:black;background:yellow;';
+        }
+        function ok(){
+            document.getElementById('demo1').style='color:white;background:black;';
+        }
+        function clicked1(){
+            document.getElementById('demo2').style='color:black;background:yellow;';
+        }
+        function ok1(){
+            document.getElementById('demo2').style='color:white;background:black;';
+        }
+
+        function clicked2(){
+            document.getElementById('demo3').style='color:black;background:yellow;';
+        }
+        function ok2(){
+            document.getElementById('demo3').style='color:white;background:black;';
+        }
+
+        function clicked3(){
+            document.getElementById('demo4').style='color:black;background:yellow;';
+        }
+        function ok3(){
+            document.getElementById('demo4').style='color:white;background:black;';
+        }
+
+        function clicked4(){
+            document.getElementById('demo5').style='color:black;background:yellow;';
+        }
+        function ok4(){
+            document.getElementById('demo5').style='color:white;background:black;';
+        }
+
+        function clicked5(){
+            document.getElementById('demo6').style='color:black;background:yellow;';
+        }
+        function ok5(){
+            document.getElementById('demo6').style='color:white;background:black;';
+        }
+
+        
+    </script>
+
+</body>
+</html>

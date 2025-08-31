@@ -1,0 +1,53 @@
+﻿function deviceinfo() {
+   
+    divname = getMobileOperatingSystem();
+    
+    if (divname == "iOS") {
+        var standalone = window.navigator.standalone,
+            userAgent = window.navigator.userAgent.toLowerCase(),
+            safari = /safari/.test(userAgent),
+            ios = /iphone/.test(userAgent);
+        
+        if (ios) {
+            $('#googleplaymob').hide();
+            $('#googleplaymobbro').hide();
+            $('#iphonemobbro').hide();
+            $('#iphonemob').show();
+        }
+        else {
+            $('#googleplaymob').hide();
+            $('#googleplaymobbro').hide();
+            $('#iphonemobbro').show();
+            $('#iphonemob').hide();
+        }
+       
+    }
+    else if (divname == "unknown") {
+        $('#googleplaymob').show();
+        $('#googleplaymobbro').show();
+        $('#iphonemobbro').show();
+        $('#iphonemob').show();
+    }
+    else {
+        $('#googleplaymob').show();
+        $('#googleplaymobbro').hide();
+        $('#iphonemobbro').hide();
+        $('#iphonemob').hide();
+    }
+
+}
+function getMobileOperatingSystem() {
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (userAgent.match(/iPad/i) || userAgent.match(/iPhone/i) || userAgent.match(/iPod/i)) {
+        return 'iOS';
+
+    }
+    else if (userAgent.match(/Android/i)) {
+
+        return 'Android';
+    }
+    else {
+        return 'unknown';
+    }
+}

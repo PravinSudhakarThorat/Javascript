@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Modle</title>
+</head>
+<body>
+    <!-- <h1>Dom</h1>
+    <p>Document Object Model</p>
+    <p>je html element/tag vr operation perform krtat tyala dom mhantat</p> -->
+
+    <!-- <h1 id="data"><b>Welcome HTML</b></h1>
+    <h1 id="demo">Welcome CSS</h1> -->
+
+    <!-- <script>
+        let a=document;
+        let b=document.head;
+        let c=document.body;
+        console.log(a);
+        console.log(b);
+        console.log(c);
+
+        // ID selector 
+        // get
+        let d=document.getElementById('data');
+        console.log(d);
+
+        // diff bet innerhtml and innertext 
+        // innerhtml tag sobat o/p show krte and innrertext only text show kete
+        console.log(d.innerHTML);
+        // console.log(innerText);
+
+        // set 
+        document.getElementById("demo").innerHTML="<mark> Welcome Js </mark>";
+        // document.getElementById('demo').innerText="Welcome Dom concept";
+    </script> -->
+
+    <!-- class Name  -->
+    <!-- <h2 class="demo1">Welcome Java</h2>
+    <h2 class="demo1">Welcome python</h2>
+    <h2 class="demo2">Welcome Ruby</h2>
+    <h2 class="demo2">Welcome Node</h2> -->
+    
+    <!-- <script>
+        // get 
+        let l=document.getElementsByClassName("demo1");
+        // console.log(l);
+        console.log(l[0]);
+        console.log(l[0].innerHTML);
+        console.log(l[1]);
+        console.log(l[1].innerHTML);
+
+        // set 
+        let ll=document.getElementsByClassName('demo2');
+        ll[1].innerHTML="Welcome js";
+    </script> -->
+
+    <!-- Tag Name -->
+    <!-- <pre>HTML</pre> -->
+    <!-- change the innerHTML in set dom  -->
+    <!-- <pre>CSS</pre>
+    <p>Java</p>
+    <pre>Python</pre> -->
+
+    <!-- <script>
+        let x=document.getElementsByTagName('pre');
+        console.log(x);
+        console.log(x[1])
+        console.log(x[2])
+        console.log(x[2].innerHTML);
+
+        document.getElementsByTagName('pre')[1].innerHTML="Node";
+    </script> -->
+
+<!-- exampler -  -->
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bootstrap</li>
+        <li>Java</li>
+        <li>Js</li>
+        <li>Ruby</li>
+        <li>Python</li>
+        <li>Node</li>
+        <li>Angular</li>
+        <li>React</li>
+    </ul>
+
+    <script>
+        let j=document.getElementsByTagName('li');
+        console.log(j);
+        for(let i=0; i<j.length; i++){
+            document.write(j[i].innerHTML+"<br>");
+        }
+    </script>
+    
+</body>
+</html>

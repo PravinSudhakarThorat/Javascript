@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Mouse Event</title>
+</head>
+<body>
+    <!-- type of event 
+    Mouse Event - onclick, ondblclick, onmouseover, onmouseout, oncontextmenu, onmouseenter, onmouseleave
+    Keyboard Event - onkeypress, onkeydown, onkeyup
+    form event - onfocus, onchange, onblur, onselect, onsubmit
+    window event - onresize, onscroll -->
+    
+    <!-- onclick, ondblclick, onmouseover, onmouseout, oncontextmenu, 
+    onmouseenter, onmouseleave -->
+
+    <!-- onclick  -->
+
+    <button onclick="mouseEvent()">Click</button>
+
+    <script>
+        function mouseEvent(){
+            alert("done");
+        }
+    </script>
+
+    <style>
+        .box{
+            height: 200px;
+            width: 200px;
+            background-color: blue;
+        }
+    </style>
+
+    <div class="box" onclick="mouseEventBox()"></div>
+    <script>
+        let mouseEventBox = () => {
+            document.getElementsByClassName("box")[0].style.background="aqua";
+        }
+    </script>
+
+
+    <!-- DoubleClick  -->
+
+    <!-- <button ondblclick="doubleClick()">doubleclick</button>
+
+    <script>
+        function doubleClick(){
+            alert("Done")
+        }
+    </script>
+
+    <style>
+        .box1{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+        }
+    </style>
+
+    <div class="box1" ondblclick="doubleClick1()"></div>
+    <script>
+        let doubleClick1 = () => {
+            document.getElementsByClassName("box1")[0].style="background:green";
+        }
+    </script> -->
+
+
+
+    <!-- OnContextMenu -- perform on mouse 'right click' -->
+
+    <!-- <button oncontextmenu="contextMenu()">oncontextmenu</button>
+
+    <script>
+        function contextMenu(){
+            alert("Done");
+        }
+    </script>
+
+    <style>
+        .box2{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+        }
+    </style>
+
+    <div class="box2" oncontextmenu="contextMenu()"></div>
+
+    <script>
+        function contextMenu(){
+            document.getElementsByClassName("box2")[0].style="background:yellow;";
+        }
+    </script> -->
+
+
+    <!-- onmouseover -- content vr mouse gheun gelyavr operation perform hote
+    onmouseout -- content vrun mouse kadhlyavr operation perform hote -->
+
+    <!-- <style>
+        .box3{
+            height: 200px;
+            width: 200px;
+            background-color: black;
+        }
+    </style>
+
+    <div class="box3" onmouseover="onmouse()" onmouseout="onmouse1()"></div>
+
+    <script>
+        function onmouse(){
+            document.getElementsByClassName('box3')[0].style.borderRadius="50%";
+        }
+
+        function onmouse1(){
+            document.getElementsByClassName('box3')[0].style.border="12px solid red";
+        }
+    </script> -->
+
+
+    <!-- mouseenter  -->
+
+    <h2>onmouseenter</h2>
+<p>When we bring the cursor over the element</p>
+
+    <style>
+        .box4{
+            height: 200px;
+            width: 200px;
+            background-color: chocolate;
+        }
+    </style>
+
+    <div class="box4" onmouseenter="mouseEnter()"></div>
+
+    <script>
+        function mouseEnter(){
+            document.getElementsByClassName('box4')[0].style="background:red;";
+        }
+    </script>
+
+
+
+    <!-- onmouseleave  -->
+
+
+<h2>onmouseleave</h2>
+<p>When we remove the cursor from the element</p>
+
+    <style>
+        .box5{
+            font-size: 30px;
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+
+    <div class="box5" onmouseleave="mouseLeave()"> Pravin Thorat</div>
+
+    <script>
+        function mouseLeave(){
+            document.getElementsByClassName('box5')[0].innerHTML="I'm Pravin Thorat";
+        }
+    </script>
+
+</body>
+</html>

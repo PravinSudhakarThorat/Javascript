@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Stored</title>
+</head>
+
+<body>
+    <label for="">Your Name :</label>
+    <br>
+    <input type="text" name="yourname">
+    <br>
+    <label for="">Your Mail :</label>
+    <br>
+    <input type="email" name="yourmail">
+    <br>
+    <label for="">Your Mobile :</label>
+    <br>
+    <input type="number" name="yourmobile">
+    <br>
+    <label for="">Your Address :</label>
+    <br>
+    <input type="text" name="youraddress">
+    <br>
+    <button onclick="addobj()">Click</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sr.No</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Mobile</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+        <tbody id="addrowshere">
+
+        </tbody>
+    </table>
+
+    <script>
+        let user = [];
+        function addobj() {
+            let name = document.getElementsByName("yourname")[0].value;
+            let mail = document.getElementsByName("yourmail")[0].value;
+            let mobile = document.getElementsByName("yourmobile")[0].value;
+            let address = document.getElementsByName("youraddress")[0].value;
+
+            obj = { 'name': name, 'mail': mail, mobile: mobile, 'address': address }
+
+            if (name != '') {
+
+                user.push(obj);
+                console.table(user);
+
+                name = document.getElementsByName("yourname")[0].value = '';
+                mail = document.getElementsByName("yourmail")[0].value = '';
+                mobile = document.getElementsByName("yourmobile")[0].value = '';
+                address = document.getElementsByName("youraddress")[0].value = '';
+            }
+
+            let rows = "";
+            for(let i=1; i<user.length; i++){
+                rows += '<tr>
+                <td>adskfj</td>
+                </tr>';'
+            }
+        }
+    </script>
+</body>
+
+</html>

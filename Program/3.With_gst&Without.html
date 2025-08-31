@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gst program</title>
+</head>
+<body>
+    <h1>GST Program- with gst and without gst</h1>
+    <script>
+        let total=10005;
+        let gst=0;
+        let sgst=6;
+        let cgst=6;
+        let cal;
+        if (cal=="with") {
+            let gst=sgst+cgst;
+        }
+        if (cal=="without") {
+            let gst=0;
+        }
+        let gst1=total*gst/100;
+        let net_total=total-gst1;
+
+        console.log("Total bill = "+total+" Rs.")
+        console.log("Total gst ("+gst+"%)="+gst1+" Rs.")
+        console.log("Net Total = "+net_total+" Rs.")
+
+    </script>
+</body>
+</html>

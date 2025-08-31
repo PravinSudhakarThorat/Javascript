@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All In One Javascript</title>
+</head>
+<body>
+
+    <h1>Introduction of js</h1>
+    <h1>feature of Js</h1>
+    <h1>Types of Js</h1>
+    <h1>Output posibility js</h1>
+    <h1>Variable js</h1>
+    <h1>Keyword js</h1>
+    <h1>Diff bet var, let and const</h1>
+    <h1>Data types</h1>
+    <h1>Operator</h1>
+    <h1>condition Statement- if else if, switch case</h1>
+    <h1>Loop- While, do-while, for</h1>
+    <h1>Function 6 types</h1>
+    <h1>Name function</h1>
+    <h1>param/argument function</h1>
+    <h1>Return Keyword Function function</h1>
+    <h1>expression in function</h1>
+    <h1>anonymous function</h1>
+    <h1>Arrow function</h1>
+ 
+
+<!--     
+    <h3>Intro of js</h3>
+    ->Js is a scripting lang(Client side scripting lang)
+    Js is a OOp Language
+    JS used to program behavior of web pages
+    js is created by Brendan eich in 1995
+    js first name is mocha and then change the name is livescript then js and also know as ECMAscript
+
+    <h3>feature of js</h3>
+    ->It's case sensetive Language
+    js Syntax followed by C Prog Language
+    js is all browser support
+    js is lightweight and interpreted Language
+    Js is oops prog Language -->
+<!-- 
+    <H3>Types of Js</H3>
+    <h5>1.Inline Way Js</h5>
+    <h5>2.Internal Way Js</h5>
+    <h5>3.External Way Js</h5>
+
+    <p>1.Inline Way Js</p>
+    attribute ke through use hote html tag vr
+    <p>2.Internal Way Js</p>
+    use script tag in HTML body part and that write js in script tag
+    Example-
+    <html lang="en">
+    <head>
+        <title>Internal Js</title>
+    </head>
+    <body>
+        <Script>
+            // Write the Internal js code
+        </Script>
+    </body>
+    </html>
+
+    <p>3.External Js</p>
+    Write the js external way code is create a new js file and that file link from script tag through
+    example.
+    <script src="10.SwitchCase.js"></script> -->
+
+    <!-- <h3>Output posibility Js</h3>
+    <p id="demo">Output posibility</p>
+    <p class="demo1">Output posibility</p>
+    Example-
+    <script>
+        document.write("Hello")
+        console.log("Hello1")
+        var z=10
+        // alert(z);
+        document.getElementById("demo").innerHTML="Hello2";
+        document.getElementsByClassName("demo1").innerHTML="Hello3";
+    </script>
+    Note: semicolon is not compulsory in Js -->
+    
+    <!-- <h3>Variable of js</h3>
+    ->Is the container of storing the data value
+    Three variable var, let, const
+    example-
+    <script>
+        var a=10;
+        let b=20;
+        const c = 30;
+        console.log(a);
+        console.log(b);
+        console.log(c);
+    </script> -->
+
+    <!-- <h3>Keyword of js</h3>
+
+    <h3>Diff bet var, let and const</h3>
+    -> Firstly this three keyword and added in 2015
+    
+    var scope is global/functional
+    let scope is local/block
+    const scope is local/unique
+
+    -var is variable re-declare/update
+    let can't re-declare/update
+    const can't update
+
+    -var can be re-assigned
+    let also re-assigned
+    const can't be re-assigned -->
+
+    <!-- example of re-declare and re-assigned  -->
+    <!-- <script>
+        var d=10;
+        var d=10;
+        let e=20;
+        let e=20;
+        const f=30;
+        const f=30;
+    </script> -->
+
+    <!-- <h4>Data Types of Js</h4>
+    <p>7 Data types of js</p>
+    but mostly use 5 data type
+    primary data types-
+        1. Number
+        2. String
+        3. Boolean
+        4. undefined 
+        5. null
+        6. BigInt
+        7. Symbol
+    Object- -->
+<!-- 
+    <p>1. Number</p>
+    number is two type one is integer and second is float
+    example-
+    <script>
+        let g=10;
+        console.log(g)// g variable is integer type no.
+        let h=12.10;
+        console.log(h)// h variable is floating type no.
+    </script> -->
+
+    <!-- <p>2. String</p>
+    String is textual data. String write in single quote or double quote
+    example-
+    <script>
+        var a="Pravin";
+        let d="12";
+        // Both String 
+        document.write(a);
+        document.write(d);
+    </script> -->
+
+    <!-- <p>3. Boolean</p>
+    Boolean is two valus one is "true" and second is "false"
+    example-
+    <script>
+        const a=true
+        const e=false;
+        document.write(a)
+        document.write(e);
+    </script> -->
+
+    <!-- <p>4. undefined</p>
+    undefined means variable declare but not assigned
+    example-
+    <script>
+        let f;
+        document.write(f);
+    </script> -->
+
+    <!-- <p>5. Null</p>
+    Null means "Do Nothing"
+    <script>
+        let m=null;
+        document.write(m);
+    </script> -->
+
+    <!-- <h3>Operator</h3>
+    Eight Types of operator
+    1. Arithmatic op
+    2. Assignment op 
+    3. Comparison op 
+    4. inc & dec op 
+    5. logical op 
+    6. Ternary op 
+    7. Bitwise op 
+    8. Concatenation op  -->
+
+    <!-- <p>1. Arithmatic operator</p>
+    use +,-,*,/,% 
+    example- 
+    <script>
+        var l=10;
+        var n=3;
+        document.write(l+n+"<br>");//13
+        document.write(l-n+"<br>");//7
+        document.write(l*n+"<br>");//30
+        document.write(l/n+"<br>");//3.3333
+        // Provide the reminder
+        document.write(l%n+"<br>");//1
+    </script> -->
+
+    <!-- <p>2. Assignment operator</p>
+    use =, +=,-=,*=,/=,%= 
+    example- 
+    <script>
+        var l=10;
+        var m=7;
+        var n=3;
+        document.write(l);//10
+        l+=m;
+        document.write(l);//17
+        l-=m;
+        document.write(l+"<br>");//10
+        l*=n;
+        document.write(l+"<br>");//30
+        l/=n;
+        document.write(l+"<br>");//10
+        l%=n;
+        document.write(l);//1
+    </script> -->
+
+    <!-- <p>3. Comparison Operator</p>
+    provide the always boolean value -->
+    <!-- use <, >, <=, >=, !=, ==, === -->
+    <!-- example-
+    <script>
+        let l=40;
+        let n=50;
+        console.log(l<n)//true
+        console.log(l>n)//false
+        console.log(l<=n)//true
+        console.log(l>=n)//false
+        console.log(l!=n)//true
+
+        let m="40";
+        let o=40;
+        // == operator check only values 
+        console.log(l==n);//false
+        console.log(l==m);//true
+        // === operator is check values and data type
+        console.log(l===n);//false
+        console.log(l===o);//true
+        console.log(l===m);//false
+    </script> -->
+
+    <!-- <p>4. Inc and Dec operator</p>
+    inc ++ and dec -- op  -->
+    <!-- <script>
+        var w=12;
+        console.log(w);//12
+        console.log(w++);//12
+        console.log(++w);//14
+        console.log(++w);//15
+        console.log(w--);//15
+        console.log(w--);//14
+        console.log(--w);//12
+        console.log(w);//12
+    </script> -->
+
+    <!-- <p>5. Logical Operator</p>
+    && and || operator  -->
+    <!-- <script>
+        let v=12;
+        let w=13;
+        let x=14;
+        
+        // Both condition is True to o/p is true otherwise o/p is false 
+        console.log((a<b) && (w>x))//false
+        console.log((w>v) && (x>w))//true
+
+        // Only One condition is True to o/p is true And both condition false to o/p is false
+        console.log((a<b) || (w>x))//false
+        console.log((w>v) || (x>w))//true
+        console.log((x>w) || (w<v))//true
+    </script> -->
+
+    <!-- <p>6. Ternary Operator</p>
+    use ?: -->
+    <!-- <script>
+        let age=12;
+        let xy=age>18? "You Can Drive" : "You can't Drive";//You can't drive
+        document.writeln(xy);
+    </script> -->
+
+    <!-- <p>7. Bitwise Operator</p>
+    use & | -->
+    <!-- <script>
+        let x=12;
+        let y=13;
+        document.writeln(x & y);
+        document.writeln(x | y);
+    </script> -->
+
+    <!-- <h3>Condition Statement if else if</h3>
+    use conditonal Statement are used to perform any different condition  -->
+    <!-- Syntax- -->
+    <!-- <script>
+        // if (condition) {
+            
+        // } else {
+            
+        // }
+
+        // Example -
+        let marks=90;
+        if(marks>=90){
+            document.write("Grade A+")
+        }
+        else if(marks>=80){
+            document.writeln("Grade A-");
+        }
+        else if(marks>=70){
+            document.writeln("Grade B");
+        }
+        else if(marks>=60){
+            document.writeln("Grade B-");
+        }
+        else if(marks>=50){
+            document.writeln("Grade C+");
+        }
+        else if(marks>=40){
+            document.writeln("Grade C-");
+        }
+        else{
+            document.write("Fail");
+        }
+    </script> -->
+
+    <!-- <h1>Switch Case</h1>
+    Switch case use Statement to select one of many block to be executed.
+    and Break is use on switch case because if any condition true to switch case is will be terminate
+    Syntax- -->
+    <!-- <script>
+        // switch (expression) {
+        //     case value:
+        //         code;
+        //         break;
+        
+        //     default:
+        //         break;
+        // }
+
+        // example-
+        let froot="Orange";
+        switch(froot){
+            case "Papaya":
+                document.write("papaya price is Rs. 30/-");
+                break;
+            case "Orange":
+                document.write("Orange price is Rs. 120/-")
+                break;
+            case "Mongo":
+                document.write("Mangos peice is Rs. 170/-");
+                break;
+            default:
+                document.write("Other Froot");
+        }
+    </script> -->
+
+
+    <!-- <h3>Loop- While Loop</h3>
+    cases- initialization, conditon and Statement -->
+    <!-- <script>
+        // syntax -
+        // while (condition) {
+        //     statement
+        // }
+
+        // Example- 
+        const gadya=["BMW", "Scorpio", "Bolero", "Volvo", "Saab", "Ford"];
+        const i=0;
+        while(gadya[i]){
+            document.write(gadya[2]);
+            i++;
+        }
+    </script> -->
+
+    <!-- <h3>do-while Loop</h3>
+    cases- initialization, statement and condition -->
+    <!-- <script>
+        let k=1;
+        do {
+            document.write(k+"<br>");
+            k++;
+        } while (k<=15);
+    </script> -->
+
+    <!-- <h3>For Loop</h3>
+    initialization, condition, inc, statement -->
+    <!-- <script>
+        // syntax-
+        // for (let index = 0; index < array.length; index++) {
+        //     StaticRange
+        // }
+        
+        // example -
+        let name=["pravin", "Vishal", "Sam", "Rahul", "Rishi"];
+        for(let q=0; q<=name.length; q++){
+            document.write(q);
+        }
+    </script> -->
+
+    <!-- <h3>Function</h3>
+    <p>1. Name function</p>
+    function is a block of code which perform a perticular task -->
+
+    <!-- <script>
+        // syntax- 
+        // function name() {
+        //     code of function
+        // }
+        // name();
+
+        function add(){
+            let x=12;
+            let y=12;
+            let c=x+y;
+            document.write(c);
+        }
+        add()
+    </script> -->
+
+    <!-- <p>2. function param/argum</p>
+    function provide the parameters and argumeters -->
+    
+    <!-- <script>
+        // syntax-
+        // function name(params) {
+        //     code of function
+        // }
+        // name("qwe");
+
+        function sub(p, q){
+            let r=q-p;
+            document.write(r);
+        }
+        sub(11, 14);
+    </script> -->
+
+    <!-- <p>3. Return Keyword</p>
+    When js reacches a return statement, the function will stop executing. -->
+
+    <!-- <script>
+        function mul(l, m){
+            return l*m;
+        }
+        let n=mul(4, 10);
+        document.write(n);
+    </script> -->
+
+    <!-- <p>4. Function expression</p>
+    used to define a function inside an expression -->
+
+    <!-- <script>
+        const area=function(w, h){
+            return w*h
+        }
+        document.write(area(3,4));
+    </script> -->
+
+    <!-- <p>5.Function anonymous</p>
+    A function that does not have any name associated with it. -->
+
+    <!-- <script>
+        let greet = function(plateform){
+            document.write("Good "+plateform)
+        }
+        greet("morning");
+    </script> -->
+
+    <!-- <p>6. Arrow Funciton</p>
+    Arrow fun allow us to write shorter Function syntax-
+    if your have param, you pass then inside the param -->
+
+    <!-- <script>
+        // syntax -
+        // let arrowfun = (a, b) => a + b;
+
+        // example - 
+        let divi = (x, y) =>{
+            document.write(x / y);
+        }
+        divi(15, 5);
+    </script> -->
+
+</body>
+</html>

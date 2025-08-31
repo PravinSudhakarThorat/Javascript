@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Event</title>
+</head>
+<body>
+    <!-- onfocus ha aapn element vr visit kelya kelya operation perform hote -->
+    <!-- onblur he aapn element vr visit karun alya nantr operation perform krte means element vr 
+    visit zalyanantr aapn dusre kuth click kelyavr he operation perform hote -->
+    <!-- onchange jevha aapn kontya element vr click kru tevha operation perform hoel ex- backgroound asel tr
+    tyacha background change hoel--><!--or-->
+    <!-- Jab html/element vr value change hote tevha onchange work hote. -->
+    <!-- onselect jr aapn input madhe data feel kela tr to aapn copy/select krnyacha try krt asel tevha onselect use hoto 
+    mhanje to data aapn copy krt aslyas onselect operation perform krto -->
+    <!-- onsubmit jr tumhi purn data feel kela asel tr perform hoel operation or
+    data submit kraycha aslyas submit button vr click kelyas onsubmit perform hoel -->
+    
+<form action="save.html" onsubmit="return confirm('Are you sure')">
+
+    <input type="text" id="inp1" onfocus="focusf('inp1')" onblur="blurf('inp1')" onselect="selectf()"><br><br>
+    <input type="text" id="inp2" onfocus="focusf('inp2')" onblur="blurf('inp2')"><br><br>
+    <input type="text" id="inp3" onfocus="focusf('inp3')" onblur="blurf('inp3')"><br><br>
+    <select name="" id="sel" onchange="changef()">
+        <option value="">HTML</option>
+        <option value="">CSS</option>
+        <option value="">JS</option>
+    </select>
+    <button>Submit</button>
+</form>
+
+    <script>
+        function focusf(att){
+            document.getElementById(att).style.background="red";
+            // document.getElementById('inp2').style.background="red";
+            // document.getElementById('inp3').style.background="red";
+        }
+        let blurf=(att)=>{
+            document.getElementById(att).style.background='green';
+        }
+        let changef=()=>{
+            document.getElementById('sel').style.background='pink';
+        }
+        function selectf(){
+            document.getElementById('inp1').style.background='yellow';
+        }
+    </script>
+</body>
+</html>

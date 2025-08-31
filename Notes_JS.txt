@@ -1,0 +1,378 @@
+
+diffrence bet var, let and const?
+->var scope is global/functional
+let scope is local/block
+const scope is local/unique
+-var is variable re-declare/update
+let can't re-declare/update
+const can't update
+-var can be re-assigned
+let also re-assigned
+const can't be re-assigned
+
+diff bet primitive data type(DT) and non-primitive data type?
+->primitive dt is already defined and non-pdt is defined by user
+pdt is default values but nonpdt value is null
+pdt is size ex 2,4,8byte and non-pdt is size 'not defined'
+
+
+Explain implicit type coersion in js?
+->
+
+diff bet while and do-while loop?
+->
+
+what is NaN property in js?
+->NaN is not-a-number
+NaN is not a legal no
+isNaN() Method return true if value is not-a-number
+Number.isNaN() method return true if Number is not-a-number
+
+// Diff Java and JavaScript
+// Java - Java is developed by James Gosling in 1995
+// -Java is oops programming lang 
+
+// JavaScript - is developed by Breden eich in 1995
+// - Is Scripting lang Client side scripting lang
+// - Used the program behaviour of web page
+// - JavaScript is first name of mocha and then liveScript
+// - also object based programming lang
+// - Interprted/Dynamically programming lang 
+
+
+// Data types-
+// Number
+// String
+// Boolean
+// undefined
+// null
+// Symbol
+// Object
+
+// Feature-
+// Is Follow the syntax & structure of c lang
+// Its oops lang
+// All browser support
+// Its lightweight and interpreter lang
+// case-sensitive lang
+
+// Advantages-
+// Less server interaction
+// Immediate feedback to the visitor
+// Increase interactivity
+// Richer interface
+
+// How to create an object in js?
+// var obj = {
+//     name: "pravin",
+//     college: "IMSCDR"
+// }
+// console.log(obj)         // Provide the only one line o/p
+
+// What is Argument and typeof arg to passed a function 
+// ->passed a fun using typeof operator
+// function fun(x){
+//     console.log(typeof x, arguments.length);
+// }
+// fun();              // Undefined 0
+// fun(5)              // number 1
+// fun("1", '3', "5")  // String 3
+
+// Scope of a variable
+// Global variable/Scope - Is Visible everyWhere in js code means declare in outside the function
+// Local Variable -visible only within a fun where its def. fun parameter are always local to
+//                 to the fun means is declare to the inside the function
+
+// var a = ['dog', 'cat', 'hen']
+// a[100] = 'fox';
+// console.log(a.length)
+
+// let cipherText = [..."YZOGUT QSDLFJLSDFJ ASDF SD F"]
+//  let plainText = "";
+//  console.log(plainText)
+
+// console.log(typeof(42))
+
+// Define Closer - Wnen a variable defined outside scope but access
+//                 inner scope is called closer.
+// var num = 10;
+// function sum(){
+//     console.log(num + num)
+// }
+// sum()
+
+// Want to return the character from specific index 
+// var str = "pravinThorat"
+// console.log(str.charAt(4))
+
+// Comment - Single line comment and multiline comment.
+/* forward slash and asterisk symbol*/
+
+
+// undefined - Data type is used defined variable but not assigned 
+// var x;
+// var y = undefined;  // both undefined data types
+// Null - No value at all
+// var a = null // Do Nothing
+
+// Typeof operator - check the data types
+// console.log(typeof(10))
+// console.log(typeof("pravin"))
+// console.log(typeof(true))
+// console.log(typeof(NaN))
+
+// Array - collection of similar value
+// let arr = ["red", "green", "blue", "yellow", 'pink']
+// console.log(arr)
+// let arr1 = [1, 3, 5, "pravin"]
+// console.log(arr1)
+
+// Negative Infinity - Is a no derived by dividing the negative number by zero
+// var num=-5;  
+// function display()  
+// {  
+//   document.writeln(num/0);  
+// }  
+// display();
+
+// "use strict"; 
+// x=10;    
+// console.log(x);   
+
+// Math Object - Is mathematical operation
+// function display()
+// {
+//   console.log(Math.random())
+// }
+// display();
+
+// Date 
+// function display()
+// {
+//     var date = new Date()
+//     var day = date.getDate()
+//     var month = date.getMonth()+1
+//     var year = date.getFullYear();
+//     console.log(day+"/"+month+"/"+year)
+// }
+// display()
+
+// function display()  
+// {  
+// var arr1= [1,2,3,4,5,6,7,8,9,10];
+//        arr1.copyWithin(3);  
+//        console.log(arr1);    
+// }  
+// display();
+
+// Map function - used to declare the first array and tya first array vrun kahi
+// dusra array create kraycha asel tr map function use hote
+Create a new array by applying a provided callback function to each element of an existing array.
+// let a = [1,2,3,4,5]
+// let a1 = a.map((value)=>{
+//     return value*2
+// })
+// console.log(a, a1)
+
+// Filter - Means value filter kr deta he 
+// koi array diya ho aur usme se koi value niklna ho to filter use hota he
+Create a new array containing elements that satisfy a specified condition on existing array.
+means we provide the condition on existing array and then we have a created new array.
+syntax : const newArray = array.filter(callbackFunction);
+// let a = [1,2,3,4,5]
+// let a1 = a.filter((value)=>{
+//     return value<=3
+// })
+// console.log(a, a1)
+
+// Reduce - values ki addition krta h reduce function and jin value ki addition
+// ho jati hai o values reduce ho jati hai
+// means - pahile 2 value add and then first 2 value reduce is tarah kam krta hai 
+It's predefined method. use to reduce an array to Single value by passing a Callback
+function on each element of the array.
+Means provide the single value from reduce function
+syntax : array.reduce(reducerFunction, initialValue);
+// let a = [1,2,3,4,5]
+// let a1 = a.reduce((val, val1)=>{
+//     return val+val1
+// })
+// console.log(a, a1)
+
+// spread operator - used three dots. its means copy past values of array 
+// for ex ek array chi value ahet 4,5 and so many tr tya aaplyala jr spread operator madhe use
+// kraychya asel tr aapn to array cha variable name deun with three dot deto
+// var arr = [1,2,4,5,6]
+// var arr1 = [...arr, 7,8]
+// console.log(arr)
+// console.log(arr1)
+
+// Asyncronuos
+// console.log("pravin is good boy")                //run fist
+// setTimeout(() => {
+//     console.log("Used in settimeout methos")
+// }, 1000);                                        //run last
+// console.log("Pravin is a bad boy")               //run second
+// that means js or asyncronous konasathi thamabt nahi
+
+// Promises/fileSystem 
+Producing code" is code that can take some time
+"Consuming code" is code that must wait for the result
+A Promise is an Object that links Producing code and Consuming code
+// let fs = require("fs")
+// fs.readFile("file.txt", "utf-8", (err, data)=>{  //run last
+//     console.log(err, data)
+// })
+// console.log("This is read file")                 //run first
+
+Explain call(), apply() and, bind() methods.
+->call():
+It’s a predefined method in javascript.
+function sayHello(){
+  return "Hello " + this.name;
+}
+var obj = {name: "Sandy"};
+sayHello.call(obj);
+
+call() method, you can write a method that can be used on different objects.
+
+apply():
+The apply method is similar to the call() method. The only difference is that,
+call() method takes arguments separately whereas, apply() method takes arguments as an array.
+ bind():
+This method returns a new function, where the value of “this” keyword will be bound to 
+the owner object, which is provided as a parameter.
+
+
+What is the difference between exec () and test () methods in javascript?
+->test () and exec () are RegExp expression methods used in javascript.
+We'll use exec () to search a string for a specific pattern, and if it finds it, it'll return the pattern directly; else, it'll return an 'empty' result.
+We will use a test () to find a string for a specific pattern. It will return the Boolean value 'true' on finding the given text otherwise, it will return 'false
+
+
+High order function?
+->higher-order function is an accepts functions as parameters and/or returns a function.
+Example
+let printMsg = (evenFunc, num) => {
+  console.log(`The number ${num} is an even number: ${isNumEven}.`)
+}
+printMsg(isEven, 4);
+
+
+Optional Chaining Operator (?.) ?
+The Optional Chaining Operator returns undefined if an object is undefined or null (instead of throwing an error).
+
+
+setInterval()
+The setInterval() method calls a function at specified intervals (in milliseconds).
+The setInterval() method continues calling the function until clearInterval() is called, or the window is closed.
+1 second = 1000 milliseconds.
+Example-
+setInterval(myTimer, 1000);
+function myTimer() {
+  const date = new Date();
+  document.getElementById("demo").innerHTML = date.toLocaleTimeString();
+}
+
+
+Callback function?
+->A callback is a function passed as an argument to another function
+Example-
+function mainFunction(callback) {
+  console.log("Performing operation...");
+  setTimeout(function() {
+    callback("Operation complete");
+  }, 1000);
+}
+function callbackFunction(result) {
+  console.log("Result: " + result);
+}
+mainFunction(callbackFunction);
+
+
+Callback hell?
+->Callback hell is a phenomenon where a Callback is called inside another Callback.
+It is the nesting of multiple Callbacks inside a function.
+
+
+Promises?
+->Producing code" is code that can take some time
+"Consuming code" is code that must wait for the result
+A Promise is an Object that links Producing code and Consuming code
+Example
+new Promise((resolveOuter) => {
+  resolveOuter(
+    new Promise((resolveInner) => {
+      setTimeout(resolveInner, 1000);
+    }),
+  );
+});
+
+
+Await/Async?
+->The await operator is used to wait for a Promise and get its fulfillment value. 
+It can only be used inside an async function or at the top level of a module.
+Example-
+function resolveAfter2Seconds(x) {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve(x);
+    }, 2000);
+  });
+}
+async function f1() {
+  const x = await resolveAfter2Seconds(10);
+  console.log(x); // 10
+}
+
+
+Try/Catch/Finally?
+->The try...catch statement is comprised of a try block and either a catch block, 
+a finally block, or both. The code in the try block is executed first, 
+and if it throws an exception, the code in the catch block will be executed.
+The code in the finally block will always be executed before control flow exits the entire construct.
+Example-
+try {
+  tryStatements
+} catch (exceptionVar) {
+  catchStatements
+} finally {
+  finallyStatements
+}
+
+difference bet JavaScript vs jQuery?
+-Js web developement programming lang.
+-jQuery is Js labrary.
+-Js is not depend on jQuery.
+-jQuery is depend on Js.
+-both all browser support.
+
+What is eval?
+-eval() is a function that executes a string of JavaScript code.
+let x = 10;
+let y = 20;
+let result = eval("x + y");   // result will be 30
+console.log(result);
+
+
+Pass by value and pass by reference?
+-Pass by value primitive data type and pass by reference means non primitive data type
+-pass by value : let a = 5;
+                  let b = a;
+                  b = a + 5;        // change only b value this is pass by value
+                  console.log(a, b)
+
+-Pass by Reference : let obj1={name: "Pravin"}
+                    let obj2 = obj1;
+                    obj1.name ="Thorat";      // change both name this is pass by reference
+                    console.log(obj1, obj2)
+
+
+Diff bet function expression and function declaration?
+-Function declaration is a function that is declared with the function keyword.
+-Function expression is a function that is assigned to a variable.
+
+Feature	          Function Declaration	                          Function Expression
+Hoisting	      ✅ Yes (Can be called before definition)	    ❌ No (Must be defined first)
+Syntax	        function name() {}	                          const name = function() {};
+Named Function	✅ Always named	                            ✅ Can be named or anonymous
+Best Use Case	  When defining reusable functions	            When passing functions as arguments (e.g., callbacks)

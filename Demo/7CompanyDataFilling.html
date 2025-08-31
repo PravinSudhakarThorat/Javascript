@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busine Details</title>
+        <!-- icon logo -->
+        <link rel = "icon" href ="http://a2zithub.org/training/uploads/165658432347113407.png" type = "image/x-icon">
+
+        <!-- font awesome -->
+        <script src="https://kit.fontawesome.com/6a0fd0b886.js" crossorigin="anonymous"></script>
+
+        
+    <style>
+        *{
+          margin: 0px;
+          padding: 0px;
+      }
+      body{
+          background-color: darkcyan;
+      }
+      .btnall{
+          background-color: rgb(12, 12, 43);
+          color: white;
+          font-weight: bold;
+          font-size: 16px;
+          border-radius: 6px;
+          width: 150px;
+          height: 50px;
+          text-align: center;
+          margin-top: 100px;
+          margin-left: 10px;
+      }
+      .btnall a{
+         text-decoration: none;
+         color: white;
+      }
+      .btnall:hover{
+         background-color: white;
+         color: black;
+         border: none;
+         border-radius: 7px;
+      }
+      .empform{
+          width: 1000px;
+          height: 400px;
+          border: 2px solid black;
+          margin-top: 20px;
+          background-color: white;
+      }
+      #form1{
+          margin-left: 100px;
+      }
+      #form2{
+          margin-left: 265px;
+      }
+      #form3{
+          margin-left: 430px;
+      }
+      .empform h1{
+          margin-top: 20px;
+          margin-bottom: 20px;
+          color: darkslategrey;
+          margin-left: 20px;
+          font-weight: bold;
+      }
+      .empform fieldset{
+          width: 250px;
+          height: 60px;
+          margin-left: 70px;
+          margin-top: 25px;
+          float: left;
+          font-weight: bold;
+      }
+      .empform legend{
+          width: 150px;
+          height: 25px;
+          border: 1px solid black;
+          background-color: black;
+          color: white;
+          margin-left: 20px;
+          padding: 5px;
+      }
+      .empform button{
+          width: 250px;
+          height: 45px;
+          font-weight: bolder;
+          background-color: orange;
+          border: none;
+          border-radius: 5px;
+          margin-top: 50px;
+          margin-left: 30px;
+          font-size: 15px;
+      }
+      .empform i{
+          margin-left: -20px;
+      }
+  </style>
+</head>
+<body>
+    
+    <button class="btnall" id="btn1" style="margin-left: 100px" onclick="openmyform1()"> BUSINESS</button>
+    <button class="btnall" id="btn2" onclick="openmyform2()">EMPLOYEE</button>
+    <button class="btnall" id="btn3" onclick="openmyform3()"> OTHER</button> 
+   
+    <script>
+        function openmyform1() {
+             if (document.getElementById('form1').style.display == 'none') {
+                 document.getElementById('form1').style.display = 'block';
+                 document.getElementById('form2').style.display = 'none';
+                 document.getElementById('form3').style.display = 'none';
+             } else {
+                 document.getElementById('form1').style.display = 'none';
+             }
+         }
+     </script>
+
+    <!-- form1 -->
+    <form action="" class="empform" id="form1">
+        <h1>MEMBER BUSINESS DETAIL UPDATE</h1>
+        <fieldset>
+            <legend>Business Category</legend>
+            <i class="fa-solid fa-house"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Businee Name</legend>
+            <i class="fa-solid fa-house"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Owner Name</legend>
+            <i class="fa-solid fa-user"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Starting date</legend>
+            <i class="fa-solid fa-calendar-days"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Your E-mail</legend>
+            <i class="fa-solid fa-envelope"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Phone</legend>
+            <i class="fa-solid fa-phone"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Whatsapp Number</legend>
+            <i class="fa-brands fa-whatsapp"></i>
+        </fieldset>
+        <button style="margin-top: 80px;">Save & Add More Job Detail</button>
+    </form> 
+
+
+
+
+    <!--form2  -->
+    
+    <form action="" class="empform" id="form2" style="display: none;" >
+        <h1>MEMBER JOB DETAIL UPDATE</h1>
+        <fieldset>
+            <legend>Company</legend>
+            <i class="fa-solid fa-house"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Company</legend>
+            <i class="fa-solid fa-house"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Position</legend>
+            <i class="fa-solid fa-user"></i>
+        </fieldset>
+        <fieldset>
+            <legend>Job Starting</legend>
+            <i class="fa-solid fa-calendar-days"></i>
+        </fieldset>
+        <fieldset style="width: 575px;">
+            <legend>Company</legend>
+            <i class="fa-solid fa-house"></i>
+        </fieldset>
+
+        <button style="float:left; margin-top: 150px;margin-left: -570px;">Save & Add More Job Detail</button>
+
+    </form> 
+
+     <script>
+        function openmyform2() {
+             // document.getElementById('form1').style.display = 'block';
+             if (document.getElementById('form2').style.display === 'none') {
+                 // form.style.display = 'block';
+                 document.getElementById('form2').style.display = 'block';
+                 document.getElementById('form1').style.display = 'none';
+                 document.getElementById('form3').style.display = 'none';
+             } else {
+                 // form.style.display = 'none';
+                 document.getElementById('form2').style.display = 'none';
+             }
+         }
+     </script>
+
+   <!-- form3 -->
+    <form action="" class="empform" id="form3" style="display: none; width: 840px;">
+        <h1>MEMBER OTHER WORKING DETAIL </h1>
+        <fieldset style="width: 750px;">
+            <legend >Title</legend>
+            <i class="fa-solid fa-user"></i>
+        </fieldset>
+        <fieldset style="width: 750px;">
+            <legend>Desciption</legend>
+            <i class="fa-solid fa-user"></i>
+        </fieldset>
+        <button style="float:left;margin-left: 300px;">Save & Add More Job Detail</button>
+    </form>
+
+     <script>
+        function openmyform3() {
+             // document.getElementById('form1').style.display = 'block';
+             if (document.getElementById('form3').style.display === 'none') {
+                 // form.style.display = 'block';
+                 document.getElementById('form3').style.display = 'block';
+                 document.getElementById('form1').style.display = 'none';
+                 document.getElementById('form2').style.display = 'none';
+             } else {
+                 // form.style.display = 'none';
+                 document.getElementById('form3').style.display = 'none';
+             }
+         }
+     </script>
+</body>
+</html>

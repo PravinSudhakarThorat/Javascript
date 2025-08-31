@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click on pass to show pass in alert</title>
+    <style>
+        *{
+            background-color: black;
+            color: white;
+        }
+        form{
+            text-align: center;
+            margin-top: 400px;
+        }
+    </style>
+
+    <script>
+        function showPassword(){
+            let pass = document.getElementById("pass").value;
+            const email = document.getElementById("email").value;
+            alert(email +" pass : "+ pass);
+        }
+
+    </script>
+</head>
+<body>
+    <div>
+        <form action="">
+            <input type="text" id="email" placeholder="Enter Email">
+            <br><br>
+            <input type="password" id="pass" placeholder="Enter password">
+            <br><br>
+            <button onclick="showPassword()">Show Pass</button>
+        </form>
+    </div>
+</body>
+</html>

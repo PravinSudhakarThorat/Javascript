@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* top */
+.top{
+    border-bottom: 1px solid #c9cdcf;
+}
+.top a{
+    /* color:#2e9d59; */
+    /* font-weight: bold; */
+    text-decoration: none;
+}
+.top button{
+    width: 80px;
+    border: 1px solid gray;
+    background-color: white;
+}
+
+/* navbar */
+.navmenu1 li:hover{
+   background-color:  
+   #dd7a33;
+}
+
+
+/* category */
+.category{
+    position: fixed;
+    top: 0;
+    z-index: 999;
+}
+
+/* check */
+.check{
+    background-image: url("https://images.pexels.com/photos/3564599/pexels-photo-3564599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    /* background-repeat: no-repeat; */
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}

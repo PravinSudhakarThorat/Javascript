@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table of Array</title>
+</head>
+
+<body>
+
+    <table border="1" width="100%" height="50%">
+        <script type="text/javascript">
+            var a = [
+                ['Sr.No', 'Name', 'E.mail', 'Address', 'Education', 'DOB', 'phone'],
+                ['1', 'Ravindra', 'nabaderavi0@gmail.com', 'Shirasgaon', 'Msc-Ana', '08-10-1995', '9975327073'],
+                ['2', 'Mahesh', 'mahesh12@gmail.com', 'Shirasgaon', 'Diploma', '03-10-1995', '8975192047'],
+                ['3', 'Sagar', 'sagar21@gmail.com', 'Shirasgaon', 'Msc-org', '13-10-1995', '8379830837'],
+                ['4', 'Dnyaneshwar', 'dnyaneshwar19@gmail.com', 'Shirasgaon', 'Msc-Ana', '23-07-1995', '9284182744'],
+                ['5', 'Tushar', 'tushar3@gmail.com', 'Godegaon', 'Bcs', '04-12-1999', '7620025016'],
+                ['6', 'Khandu', 'khandu4@gmail.com', 'Antarwali', 'Msc-org', '22-07-1994', '8796286310'],
+                ['7', 'datta', 'datta12@gmail.com', 'Sultanpur', 'ITA', '24-06-1993', '9881325311'],
+                ['8', 'Sanjay', 'Paisscomputer1@gmail.com', 'Shirasgaon', 'MA', '01-05-1993', '9011335607']
+            ]
+            console.log(a);
+
+            for (var i = 0; i < a.length; i++) {
+                document.write("<td>" + a[i][0] + "</td>")
+                document.write("<td>" + a[i][1] + "</td>")
+                document.write("<td>" + a[i][2] + "</td>")
+                document.write("<td>" + a[i][3] + "</td>")
+                document.write("<td>" + a[i][4] + "</td>")
+                document.write("<td>" + a[i][5] + "</td>")
+                document.write("<td>" + a[i][6] + "</td>")
+
+                document.write("</tr>");
+            }
+
+        </script>
+    </table>
+</body>
+
+</html>

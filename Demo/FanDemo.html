@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Fan</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .fanbox{
+            height: 400px;
+            width: 400px;
+            margin: 100px auto;
+            background-image: url('/JQuery/Images/fan2.png');
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            animation-name: fan;
+            animation-duration: 1s;
+            animation-timing-function: 1s;
+            animation-iteration-count: infinite;
+            animation-play-state: paused;
+        }
+        @keyframes fan{
+            0%{transform: rotate(0deg);}
+            100%{transform: rotate(359deg);}
+        }
+    </style>
+</head>
+<body>
+    <div class="fanbox" id="fan" data-fan="myfan"></div>
+    <button onclick="myFanDemo(0)">Stop</button>
+    <button onclick="myFanDemo(1)">1</button>
+    <button onclick="myFanDemo(2)">2</button>
+    <button onclick="myFanDemo(3)">3</button>
+
+    <script>
+        function fanDemoOne(ele){
+            return document.querySelector(ele);
+        }
+
+        function myFanDemo(speed){
+            if(speed == 0){
+                fanDemoOne('[data-fan="myfan"]').style.animationPlayState='paused';
+            }
+            else if(speed == 1){
+                fanDemoOne('.fanbox').style.animationDuration='.7s';
+                fanDemoOne('#fan').style.animationPlayState='running';
+            }
+            else if(speed == 2){
+                fanDemoOne('#fan').style.animationDuration='.4s';
+                document.querySelector('div').style.animationPlayState='running';
+            }else{
+                document.getElementById('fan').style.animationPlayState='running';
+                document.getElementById('fan').style.animationDuration='.1s';
+            }
+        }
+    </script>
+</body>
+</html>

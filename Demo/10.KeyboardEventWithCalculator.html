@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <label>First No:</label>
+    <input type="number" placeholder="Enter Value" id="inp1"><br><br>
+    <label>Second No:</label>
+    <input type="number" placeholder="Enter Value" id="inp2"><br><br> 
+    <label>Add:</label>
+    <input type="number" placeholder="Enter Value" onkeyup="add()" id="total"><br><br>
+    <label>Sub:</label>
+    <input type="number" placeholder="Enter Value" onkeyup="add()" id="total1"><br><br>
+    <label>Mul:</label>
+    <input type="number" placeholder="Enter Value" onkeyup="add()" id="total2"><br><br>
+    <label>Div:</label>
+    <input type="number" placeholder="Enter Value" onkeyup="add()" id="total3"><br><br>
+    <label>Mod:</label>
+    <input type="number" placeholder="Enter Value" onkeyup="add()" id="total4"><br><br>
+
+    <script>
+        function add(){
+            let val1 = document.getElementById('inp1').value;
+            let val2 = document.getElementById('inp2').value;
+            let c = Number(val1) + Number(val2);
+            let d = Number(val1) - Number(val2);
+            let e = Number(val1) * Number(val2);
+            let f = Number(val1) / Number(val2);
+            let g = Number(val1) % Number(val2);
+            document.getElementById('total').value=c;
+            document.getElementById('total1').value=d;
+            document.getElementById('total2').value=e;
+            document.getElementById('total3').value=f;
+            document.getElementById('total4').value=g;
+            
+        }
+    </script>
+</body>
+</html>

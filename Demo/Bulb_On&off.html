@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb on and off</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .box{
+            height: 300px;
+            width: 300px;
+        }
+        .containbox{
+            height: 300px;
+            width: 300px;
+            text-align: center;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="containbox">
+        <img class="box" id="bulb" src="/JQuery/Images/Bulb2.png" alt="">
+        <button onclick="bulb('on')">On</button>
+        <button onclick="bulb('off')">Off</button>
+    </div>
+
+    <script>
+        function bulb(state){
+            if(state == 'on')
+            {
+                document.body.style.backgroundColor='yellow';
+                document.getElementById('bulb').setAttribute('src','/JQuery/Images/Bulb1.png')
+            }
+            else{
+                document.body.style.backgroundColor='black';
+                document.getElementById('bulb').setAttribute('src','/JQuery/Images/Bulb2.png')
+            }
+        }
+
+    </script>
+</body>
+</html>

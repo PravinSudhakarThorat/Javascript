@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argument/parametorized Function</title>
+</head>
+<body>
+    
+    <input type="text" id="value" onkeyup="params(this.value)">
+    <br><br>
+
+    <script>
+
+        function fullname(fname, mname, lname){
+            let name = fname+ " " +mname+ " " +lname+ "<br>";
+            document.write(name);
+        }
+        fullname("pravin", "Sudhakar", "Thorat")
+        fullname("Vishal", "Pravin", "Thorat")
+
+
+        function params(val){
+            alert(val);
+        }
+
+    </script>
+</body>
+</html>

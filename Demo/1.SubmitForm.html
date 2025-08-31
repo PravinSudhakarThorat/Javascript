@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Demo</title>
+</head>
+<body>
+    
+    <!-- <h1>Contact Us</h1>
+    <br>
+<form action="">
+    <label for=""><b>Name :</b></label>
+    <br>
+    <input type="text" id="num1" style="width: 100%; padding: 8px;" name="Enter Name">
+    
+    <br><br>
+    <label for=""><b>Email :</b></label>
+    <br>
+    <input type="text" id="num2" style="width: 100%; padding: 8px;" name="Enter Email">
+    
+    <br><br>
+    <label for=""><b>Subject :</b></label>
+    <br>
+    <input type="text" id="num3" style="width: 100%; padding: 8px;" name="Enter Subject">
+    
+    <br><br>
+    <label for=""><b>Message :</b></label>
+    <br>
+    <textarea id="num4" cols="30" rows="5" style="padding: 8px; width:100%;"></textarea>
+    
+    <br><br><br>
+    <button onclick="addData()">Submit :</button>
+</form>
+    
+    <p id="Formdata">show</p>
+
+    <script>
+        function addData(){
+            let num1=document.getElementById("num1").value;
+            let num2=document.getElementById("num2").value;
+            let num3=document.getElementById("num3").value;
+            let num4=document.getElementById("num4").value;
+
+            let num=(num1)+(Num2)+(num3)+(num4);
+
+            document.getElementById("Formdata").value=num;
+        }
+    </script> -->
+
+    <h1></h1>
+    <form action="">
+        <label>Name</label>
+        <input type="text" name="sname" value="Pravin">
+        <br><br>
+        <label>Email</label>
+        <input type="email" name="semail" value="Thorat@gmail.com">
+        <br><br>
+        <label>Phone</label>
+        <input type="number" name="sphone" value="9588476580">
+    </form>
+    <script>
+        // data get 
+        let a=document.getElementsByName("sname");
+        console.log(a[0]);
+        console.log(a[0].value);
+        console.log(a[1])
+        console.log(a[1].value);
+        let c=a[0].value+" "+a[1].value;
+        document.getElementsByTagName("h1")[0].innerHTML=c;
+
+        // Data set 
+        document.getElementsByName("semail")[0].value="pravin79412@gmail.com";
+        document.getElementsByName("sphone")[0].value="9921127184";
+    </script>
+</body>
+</html>

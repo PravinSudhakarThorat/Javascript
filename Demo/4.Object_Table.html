@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object of Table</title>
+</head>
+<body>
+    <table border="1", width="50%">
+        <tr>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Phone</th>
+            <th>Address</th>
+            <th>Pincode</th>
+        </tr>
+        <script>
+            let a=[
+                {
+                    "Name":'Pravin',
+                    "Class":"MCA",
+                    "Phone":9588476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                },
+                {
+                    "Name":'Vishal',
+                    "Class":"MCA",
+                    "Phone":8888476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                },
+                {
+                    "Name":'Sam',
+                    "Class":"MCS",
+                    "Phone":9658076580,
+                    "Address":'Kopergaon',
+                    "PinCode":423655
+                },
+                {
+                    "Name":'Rushi',
+                    "Class":"MCA",
+                    "Phone":9588476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                },
+                {
+                    "Name":'Mahesh',
+                    "Class":"MCA",
+                    "Phone":9588476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                },
+                {
+                    "Name":'Saurabh',
+                    "Class":"MCA",
+                    "Phone":9588476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                },
+                {
+                    "Name":'Dada',
+                    "Class":"MSC",
+                    "Phone":9588476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                },
+                {
+                    "Name":'Rahul',
+                    "Class":"MCA",
+                    "Phone":9588476580,
+                    "Address":'Nagar',
+                    "PinCode":423605
+                }
+            ]
+
+
+            for(let i=0; i<a.length; i++){
+                document.write("<td>"+a[i]["Name"]+"</td>");
+                document.write('<td>'+a[i]["Class"]+'</td>');
+                document.write('<td>'+a[i]["Phone"]+"</td>");
+                document.write('<td>'+a[i]["Address"]+"</td>");
+                document.write('<td>'+a[i]["PinCode"]+"</td>");
+
+                document.write('</tr>');
+            }
+        </script>
+    </table>
+</body>
+</html>

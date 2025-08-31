@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisanserve project</title>
+    <!-- online Bootstrap 5 -->
+    <!-- css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+
+    <!-- js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
+
+    <!-- link css file -->
+    <link rel="stylesheet" href="ecommerce.css">
+    
+    <!-- font awesome -->
+    <script src="https://kit.fontawesome.com/6a0fd0b886.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="top">
+        <div class="container-fluid p-3">
+            <div class="row">
+                <div class="col-12">
+                    <span><a href="" style="color: #2e9d59;"><i class="fa-solid fa-envelope"></i>&nbsp;customer.care@kisanserv.com</a></span>
+                    &nbsp;
+                    <span style="color: #2e9d59;">|</span>
+                    &nbsp;
+                    <span><a href="" style="color: #2e9d59;"><i class="fa-solid fa-headphones"></i> &nbsp;+91 844 844 1068</a></span>
+                    &nbsp;
+                    <span style="color: #2e9d59;">|</span>
+                    &nbsp;
+                    <span>
+                        <label for="">City:</label>
+                        <select name="" id="" disabled style="height: 30px;">
+                            <option value="">Pune</option>
+                            <option value="">Mumbai</option>
+                            <option value="">Pimpari</option>
+                            <option value="">Chinchwad</option>
+                            <option value="">Nigadi</option>
+                        </select>
+                    </span>
+                    <span  style="margin-left: 520px;z-index:9999999"><a href=""style="color: black;"><i class="fa-solid fa-right-to-bracket" style="color: black;"></i>&nbsp;LOGIN</a></span>
+                    &nbsp;
+                    <span style="color: #2e9d59;">|</span>
+                    &nbsp;
+                    <span><a href=""style="color: black;"><i class="fa-solid fa-user-plus" ></i>&nbsp;SIGN UP</a></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg p-1" style="margin-bottom: 15px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://www.kisanserv.com/img/logo_new.png" alt="" style="width: 200px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 navmenu1" style="margin-left: 200px;">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#" style="color:#2e9d59;font-weight: bold;font-size: 13px;margin-left: 10px;"><i class="fa-solid fa-house"></i>&nbsp;HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"style="color:#2e9d59;font-weight: bold;font-size: 13px;margin-left:10px">ABOUT US</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color:#2e9d59;font-weight: bold;font-size: 13px;margin-left:10px">WHAT WE DO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color:#2e9d59;font-weight: bold;font-size: 13px;margin-left:10px">OUR TEAM</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color:#2e9d59;font-weight: bold;font-size: 13px;margin-left:10px">CONTACT US</a>
+                    </li>
+                              
+                </ul>  
+            </div>
+        </div>
+    </nav>
+
+    <!-- categories -->
+    <section >
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12" style="margin-bottom: 15px;">
+                    <span style="background-color: #2e9d59;padding: 10px;width: 500px;color: white;font-weight: bold;font-size: 18px;cursor: pointer;border-radius: 5px;" ><i class="fa-solid fa-bars" style="margin-left: 10px;"></i>&nbsp;Categories<i class="fa-solid fa-angle-down" style="margin-left: 200px;"></i></span>
+
+                    <span style="margin-left: 1100px;font-size:30px;color:green">
+                        <i class="fa-solid fa-user"></i>&nbsp;&nbsp;&nbsp;
+                        <i class="fa-solid fa-bag-shopping"></i>&nbsp;&nbsp;&nbsp;
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- slider -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="true" style="margin-bottom: 50px;">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="/Bootstrap/Images/slider3.JPG" class="d-block w-100" alt="... " style="width: 100px;height:500px">
+          </div>
+          <div class="carousel-item">
+            <img src="/Bootstrap/Images/slider1.JPG" class="d-block w-100" alt="..." style="width: 100px;height:500px">
+          </div>
+          <div class="carousel-item">
+            <img src= "/Bootstrap/Images/slider2.JPG" class="d-block w-100" alt="..." style="width: 100px;height:500px">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Top deals -->
+    <section style="text-align: center;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1>Top Deals</h1>
+                        <!-- KISANSERV -->
+                    <p style="font-size: 25px;">Products For You</p>
+                </div>
+                <div class="col-12">
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/793.png?r=1660051415587" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">TOMATO</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 29.00 </span><del>Rs. 60.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;1 KGS- Rs.29.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/141.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">CAPSICUM GREEN/SHIMLA MIRCH
+                                     </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 19.00 </span><del>Rs. 23.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;250 GMS- Rs.19.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/223.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">DOODHI/BOTTLE GOURD</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 27.00  </span><del>Rs. 45.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;1 NOS- Rs.27.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/2696.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">CAULIFLOWER (400 Gm to 600Gm)
+                                     </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs.27.00 </span><del>Rs. 47.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;1 NOS- Rs.27.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/105.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">BEETROOT</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 11.00 </span><del>Rs. 20.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;250 GMS- Rs.11.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/118.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 125px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">NAGPUR BRINJAL (SMALL PURPLE CHAMELI)</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 16.00 </span><del>Rs. 23.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;250 GMS- Rs.16.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/3045.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">CHERRY TOMATO</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 25.00  </span><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;100 GMS- Rs.25.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/3160.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">DESI TOMATO
+                                    </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs.19.00 </span><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;500 GMS - Rs.19.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div>
+<br>
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/710.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">AASHIRVAAD ATTA</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 220.00 </span><del>Rs. 231.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;5 KGS- Rs.220.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/497.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">BADAM / ALMOND
+                                     </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 290.00 </span><del>Rs. 300.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;250 GMS- Rs.290.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/1639.png?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">INDRAYANI RICE</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 72.68  </span><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;1 KGS- Rs.72.68&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/903.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">WALNUT
+                                     </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs.399.00 </span><del>Rs. 499.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;250 GMS- Rs.399.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/1633.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">IDLI RICE</span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 55.00 </span>
+                                <br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;1 KGS- Rs.55.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/1790.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">AMUL COW GHEE
+                                     </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs. 261.00 </span><del>Rs. 270.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;500 ML- Rs.261.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/899.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">KAJU/CASHEW WHOLE PREMIUM
+                                   </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs.239.00 </span><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;250 GMS- Rs.239.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div> 
+
+                        <div class="w-25 float-start p-2">
+                            <div class="card w-100" style="width: 18rem;">
+                                <img src="https://www.kisanserv.com/skuimages/527.jpg?r=1660063944283" class="card-img-top" alt="..." style="margin: 15px;height: 150px;width: 90%; border: 1px solid rgb(252, 248, 248);">
+                                <div class="card-body">
+                                <span class="card-text" style="font-weight: bold;font-size: 13px;">TATA SALT
+                                    24.00 25.00
+                                     </span><br>
+                                <span  style="font-weight: bold;color: blue;">Rs.24.00 </span><del>Rs. 25.00</del><br><br>
+
+                                <span style="border: 1px solid gray;padding: 5px;">&nbsp;&nbsp;1 KGS- Rs.24.00&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-angle-down"></i></span><br><br>
+
+                                <button class=" text-white p-1 border-0 float-end" style="background-color: #19bd58"><i class="fa-solid fa-cart-shopping"></i>&nbsp;SHOP NOW</button>
+                                </div>
+                            </div>
+                        </div>
+                </div>    
+            </div>
+        </div>
+    </section>
+
+    <!-- Check Now -->
+    <section>
+        <div class="container-fluid check" >
+            <div class="row p-5">
+                <div class="col-12 p-5">
+                    <h1>CHECK OUR PRICE <br>
+                        FOR DAILY USE ITEMS <br></h1>
+                    <p style="font-style: italic;">Compare karo...Phir Vishwas karo..</p>
+                    <button style="border: none;" class="btn btn-dark bg-primary">Check Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+     <!-- Customers -->
+     <section style="text-align: center;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 m-2 p-2" >
+                    <h1 style="margin-bottom: 50px;">Customers</h1>
+                </div>
+                <div class="col-12  m-2 p-2"  >
+                    <marquee behavior="" direction="" scrollamount="15">
+                        <img src="https://www.kisanserv.com/img/brands/smile-stone.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/shee-chinese.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/saundarya.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/malhar-machi.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/kimling.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/hyderabad-house.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/bhairavee.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/atharva-international.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/apulaki.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/amirchicken.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/shree_panchratna_hotel.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/rajratna.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/nilons.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/tamannahotels.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                        <img src="https://www.kisanserv.com/img/brands/mandarfoodproducts.png" alt="" style="width:150px;height:150px;margin-left:10px">
+                    </marquee>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section style="text-align: center;margin-bottom: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 m-2 p-2" >
+                    <h1 style="margin-bottom: 50px;margin-top: 50px;">Latest News</h1>
+                </div>
+                <div class="col-3 p-0">
+                    <img src="https://www.kisanserv.com/img/ET.png" alt="" class="w-25">
+                </div>    
+                <div class="col-3">
+                    <img src="https://www.kisanserv.com/img/yourstory.png" alt="" class="w-75">
+                </div>    
+                <div class="col-3">    
+                    <img src="https://www.kisanserv.com/img/PTI.png" alt="" class="w-50">
+                </div>    
+                <div class="col-3">    
+                    <img src="https://www.kisanserv.com/img/inc42_logo.jpeg" alt="" class="w-50">
+                </div>
+            </div>
+        </div>
+    </section>  
+    
+    <!-- Contacts -->
+    <section style="background-color: #052d19;color:white" class="p-2" >
+        <div class="container-fluid">
+            <div class="row" style="margin-left:50px;font-size: 15px; ">
+                <div class="col-3 p-4">
+                    <h6 style="font-weight: bold">ABOUT US</h6>
+                    <p style="text-align: justify;"> Founded in April 2015, KisanServ is a Market Linkage AgriTech company optimizing price discovery and procurement which traverses through different segments like E-Grocery, Eateries, D2C, Enterprise business and trade. Through its multifaceted approach with the confluence of technology and operational experience, the company optimizes market linkage within food sourcing. It has over 100+ business partners, 1 million consumers served and grown 10x in GMV in the last 2 years.</p>
+                </div>
+                <div class="col-3 p-4">
+                   <h6 style="font-weight: bold" class="mx-5"> QUICK LINKS</h6>
+                   <a href="" style="text-decoration: none; color:white" class="mx-5">Who we are</a><br>
+                   <a href="" style="text-decoration: none; color:white" class="mx-5">Support</a><br>
+                   <a href="" style="text-decoration: none; color:white" class="mx-5">Disclaimer</a><br>
+                   <a href="" style="text-decoration: none; color:white" class="mx-5">Contacts</a><br><br>
+                   <img class="mx-5" src="https://www.kisanserv.com/img/ssl_godaddy.gif" alt="">
+                </div>
+                <div class="col-3 p-4">
+                    <h6 style="font-weight: bold">CONTACTS</h6>
+                    <p><i class="fa-solid fa-home"></i>&nbsp;&nbsp;&nbsp;KisanServ <br>
+                    #101, 1st Floor,"Shram Saffalya",Next <br> 
+                    &nbsp;to Vijay Sales Showroom, Rahatni, <br>
+                    &nbsp;Pune: 411017, Maharashtra, India</p> 
+                    <p><i class="fa-solid fa-headphones"></i>&nbsp;&nbsp;&nbsp;+91 844 844 1068</p> 
+                    <p><i class="fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;customer.care@kisanserv.com</p>
+<br>
+                    <h6 style="font-weight: bold">CAREERS AT KISANSERV</h6>
+                     <p><i class="fa-solid fa-envelope"></i>&nbsp; &nbsp;&nbsp;careers@kisanserv.com</p> 
+                     <br>
+                     <h6 style="font-weight: bold">INVESTOR RELATIONSHIP &nbsp;<i class="fa-solid fa-indian-rupee-sign" style="font-size: 25px;"></i> </h6>
+                    <p><i class="fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;investor-relations@kisanserv.com</p>
+<br>
+                    <h6 style="font-weight: bold">PARTNERSHIP &nbsp;<i class="fa-solid fa-handshake"style="font-size: 25px;"></i> </h6>
+                    <p><i class="fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;partnership@kisanser</p>
+                </div>
+                <div class="col-3 p-4">
+                    <h6>KEEP IN TOUCH</h6>
+                    <input type="text" class="bg-dark px-5 py-2 border  mt-3 border-1">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+   </body>
+</html>

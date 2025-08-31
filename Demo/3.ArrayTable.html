@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table of Array</title>
+</head>
+<body>
+    <table border="1" height="100%" width="50%">
+        <script>
+            let a=[
+                ['Sr.No', 'Name', "Email", "Phone", "Address"],
+                ['1', 'Pravin Thorat', "thoratpravin79412@gmail.com", 9588476580, 'Kopergaon'],
+                ['2', 'Vishal Wable', "Rushikhakale@gmail.com", 6549871230, 'Kopergaon']
+            ]
+
+            for(let i=0; i<a.length; i++){
+                document.write("<td>"+a[i][0]+"</td>");
+                document.write('<td>'+a[i][1]+'</td>');
+                document.write('<td>'+a[i][2]+"</td>");
+
+                document.write('</tr>');
+            }
+        </script>
+    </table>
+</body>
+</html>

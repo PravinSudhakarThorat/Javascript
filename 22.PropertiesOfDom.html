@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Properties</title>
+</head>
+<body>
+    <!-- <p id="data1">Welcome HTML</p>
+    <p id="data2">Welcome Python</p>
+
+    <script>
+        let a=document.getElementById("data1").innerText;
+        console.log(a);
+        let b=document.getElementById("data2").innerText;
+        console.log(b);
+        // set data
+        document.getElementById("data1").innerText=b;
+        document.getElementById('data2').innerText='<mark>'+a+'</mark>';
+    </script> -->
+
+    <!-- <p id="demo1">Welcome CSS</p>
+    <p id="demo2">Welcome Java</p>
+
+    <script>
+        let x=document.getElementById("demo1").innerHTML;
+        console.log(x);
+        let y=document.getElementById("demo2").innerHTML;
+        console.log(y);
+        // set data 
+        document.getElementById("demo1").innerHTML="<mark>"+b+"</mark>";
+        document.getElementById("demo2").innerHTML=a;
+    </script> -->
+
+
+
+    <!-- <style>
+        .demo{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+        }
+        .demo3{
+            height: 200px;
+            width: 200px;
+            background-color: aqua;
+        }
+    </style>
+
+    <div id="div" class="demo demo2"></div>
+    <script>
+        let z=document.getElementById('div').getAttribute('class');
+        console.log(z);
+
+        document.getElementById('div').setAttribute('class', 'demo2 demo3');
+    </script> -->
+
+    <div class="data"></div>
+    <script>
+        document.getElementsByClassName('data')[0].style.height="200px";
+        document.getElementsByClassName('data')[0].style.width="200px";
+        document.getElementsByClassName('data')[0].style.backgroundColor='green';
+
+        document.getElementsByClassName('data')[0].style="height:200px; width:200px; background-color:yellow;";
+    </script>
+</body>
+</html>

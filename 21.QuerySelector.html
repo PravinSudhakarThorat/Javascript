@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Query Selector</title>
+</head>
+<body>
+    <p class="demo" id="data">HTML</p>
+    <p class="demo1" id="data1">CSS</p>
+    <p class="demo2" id="data2">JS</p>
+
+    <script>
+        let a=document.querySelector("p");
+        console.log(a);
+        let b=document.querySelector(".demo");
+        console.log(b);
+        let c=document.querySelector("#data");
+        console.log(c);
+        
+        let d=document.querySelectorAll("p");
+        console.log(d);
+        let e=document.querySelectorAll(".demo1");
+        console.log(e);
+        let f=document.querySelectorAll("#data1");
+        console.log(f);
+    </script>
+</body>
+</html>

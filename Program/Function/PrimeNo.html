@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime no</title>
+</head>
+
+<body>
+    <h1>Simple Function-</h1>
+    <h2 id="not"></h2>
+    <h2 id="yes"></h2>
+
+    <script>
+        function prime() {
+            let j = 9;
+            let b = false;
+            for (let i = 2; i < j; i++) {
+                if (j % i == 0) {
+                    b = true;
+                }
+            }
+            if (b == true) {
+                document.getElementById("not").innerHTML=j+" Is a not prime no";
+            }
+            else {
+                document.getElementById("yes").innerHTML=j+" Is a prime no";
+            }
+        }
+        prime();
+    </script>
+
+    <h1>Argument Function-</h1>
+    <h2 id="no"></h2>
+    <h2 id="ya"></h2>
+
+    <script>
+        function primemo(j){
+            let b = false;
+            for (let i = 2; i < j; i++) {
+                if (j % i == 0) {
+                    b = true;
+                }
+            }
+            if (b == true) {
+                document.getElementById("no").innerHTML=j+" Is a not prime no";
+            }
+            else {
+                document.getElementById("ya").innerHTML=j+" Is a prime no";
+            }
+        }
+        primemo(5);
+    </script>
+
+    <h1>Return Keyword Function</h1>
+    <h2 id="ret"></h2>
+    <h2 id="ret1"></h2>
+
+    <script>
+        function primeno1(){
+            let a=15;
+            let b=false;
+            for(let j=2; j<a; j++){
+                if(a%j==0){
+                    b=true;
+                }
+            }
+            if(b==true){
+                document.getElementById("ret").innerHTML=a+" Is a not prime number";
+            }
+            else{
+                document.getElementById("ret1").innerHTML=a+" is a prime number";
+            }
+            return a;
+        }
+        primeno1(15);
+    </script>
+</body>
+
+</html>

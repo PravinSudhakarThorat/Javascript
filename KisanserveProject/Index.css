@@ -1,0 +1,20 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.mail{
+    font-size: 17px;
+}
+.logo{
+    height: 70px;
+    width: 250px;
+    margin-right: 350px;
+}
+@media(max-width:650px){
+    .logo{
+        height: 50px;
+        width: 150px;
+        margin-right: 317px;
+    }
+}

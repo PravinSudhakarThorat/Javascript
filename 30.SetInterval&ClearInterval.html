@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setInterval and clearInterval</title>
+</head>
+<body>
+    <div id="box" style="height: 200px; width:200px; background-color: red;"></div>
+    <button onclick="set()">Start</button>
+    <button onclick="clear1()">Stop</button>
+
+    <script>
+        var a=10;
+        var id='';
+        function set(){
+            id=setInterval(demo, 1000);
+        }
+        function clear1(){
+            clearInterval(id);
+        }
+        function demo(){
+            a+=50;
+            document.getElementById("box").style.marginLeft=a+"px";
+        }
+        // demo();
+    </script>
+</body>
+</html>

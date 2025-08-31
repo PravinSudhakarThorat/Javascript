@@ -1,0 +1,98 @@
+﻿
+function getwhatsappno() {
+  
+    $.ajax({
+        type: "POST",
+        contentType: "application/json; charset=utf-8",
+        data: JSON.stringify({}),
+        url: "loadskuks2.aspx/getwhatupno",
+        dataType: "json",
+        async: false,
+        success: function (data, status) {
+            var wno = data.d;
+            $('#whatsupno').append(" <a href=\"https://wa.me/" + wno+"?text=hi\"><img src=\"img/whatsapp.svg\" alt=\"\"></a> " );
+        }
+    });
+}
+function loadpagetitle() {
+    $.ajax({
+        type: "POST",
+        contentType: "application/json; charset=utf-8",
+        data: JSON.stringify({ 'cityid': '2', 'status': '6' }),
+        //data: JSON.stringify({ 'subtypeid': glbskusubid, 'sku_cat_id': glcategoryid, 'FlagAll': loadAll }),
+        url: "Showpricelist.aspx/loadpagetitle",
+        dataType: "json",
+        async: false,
+        success: function (data, status) {
+            var varlist = data.d;
+            var txtreadonly = "";
+            //$('#products').append("<div class=\"new-arrivals slider\" > ");
+
+            var viewmore = 0;
+            $(varlist).each(function (index, o) {
+                viewmore = viewmore + 1
+                $('#sptitle').append(" <i class=\"blinking\"><i class=\"fa fa-circle\" ></i> <b>&nbsp;" + o.pricelisttitle + "&nbsp;</b></i>  ");
+
+            });
+            //$('#products').append(" </div> ");
+        }
+    });
+}
+function loadcartdetails(orderid) {
+    
+    $.ajax({
+        type: "POST",
+        contentType: "application/json; charset=utf-8",
+        data: JSON.stringify({ 'borderid': orderid }),
+        url: "../product_list.aspx/selectcartallproductlist",
+        dataType: "json",
+        async: false,
+        success: function (data, status) {
+            var varlist = data.d;
+            if (varlist.length <= 0) {
+                items = "0";
+            }
+            // $(varlist).each(function (index, o) {
+            //   var varlist = data.d;
+            else {              
+                $('#cartitem').html(varlist.length);
+                //skulist = varlist;
+            }
+            // });
+           
+        }
+    });
+}
+
+function getCookie(cname) {
+    var name = cname + "=";
+    var decodedCookie = decodeURIComponent(document.cookie);   
+    var ca = decodedCookie.split(';');
+    for (var i = 0; i < ca.length; i++) {
+        var c = ca[i];
+        while (c.charAt(0) == ' ') {
+            c = c.substring(1);
+        }
+        if (c.indexOf(name) == 0) {
+            return c.substring(name.length, c.length);
+        }
+    }
+    return "";
+}
+function tabclick(id) {
+    if (id == "1") {
+        window.open("supplierselectionautonew.aspx?" + glbindid, "_self");
+    }
+    if (id == "2") {
+        window.open("supplierselectionException.aspx?" + glbindid, "_self");
+    }
+    if (id == "3") {
+        window.open("supplierselectionNoBid.aspx?" + glbindid, "_self");
+    }
+    if (id == "4") {
+        window.open("supplierselectiononhold.aspx?" + glbindid, "_self");
+    }
+    if (id == "5") {
+        window.open("supplierselectionfilldboard.aspx?" + glbindid, "_self");
+    }
+}

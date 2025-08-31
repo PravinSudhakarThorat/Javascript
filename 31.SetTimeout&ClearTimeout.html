@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetTimeout & ClearTimeout</title>
+</head>
+<body>
+    <img src="/Bootstrap/Images/a2zlogo.png" id="img" style="height: 200px; width:200px;" alt="">
+    <button onclick="started()">Design</button>
+    <button onclick="stoped()">Stop</button>
+
+    <script>
+        var id='';
+        function started(){
+            id=setTimeout(des, 1000);
+        }
+        function stoped(){
+            clearTimeout(id);
+        }
+        function des(){
+            document.getElementById('img').style="border-radius:50%;border:10px solid green; height:200px; width=200px;"
+        }
+    </script>
+</body>
+</html>

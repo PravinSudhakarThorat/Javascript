@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form Calculation on function</title>
+</head>
+
+<body>
+
+    <input type="number" id="val1" placeholder="Enter First value">
+    <br><br>
+    <input type="number" id="val2" placeholder="Enter Second Value">
+    <br><br>
+
+    <button onclick="add()">+</button>
+    <button onclick="sub()">-</button>
+    <button onclick="mul()">*</button>
+    <button onclick="div()">/</button>
+
+    <br><br>
+    <input type="number" id="total" placeholder="Total">
+
+    <script>
+
+        function add() {
+            let val1 = document.getElementById("val1").value;
+            let val2 = document.getElementById("val2").value;
+
+            let c = Number(val1) + Number(val2);
+
+            document.getElementById("total").value = c;
+        }
+
+        function sub() {
+            let a = document.getElementById("val1").value;
+            let b = document.getElementById("val2").value;
+            let c = Number(a) - Number(b);
+            document.getElementById("total").value = c;
+        }
+
+        function mul(){
+            let x = document.getElementById("val1").value;
+            let y = document.getElementById("val2").value;
+            let z = Number(x) * Number(y);
+            document.getElementById("total").value=z;
+        }
+
+        function div(){
+            let l = document.getElementById("val1").value;
+            let m = document.getElementById("val2").value;
+            let n = Number(l) / Number(m);
+            document.getElementById("total").value=n;
+        }
+
+    </script>
+
+
+</body>
+
+</html>

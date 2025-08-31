@@ -1,0 +1,22 @@
+
+function setmenu() {
+    $(".cd-dropdown-trigger").click(function () {
+        $(".cd-dropdown").addClass("dropdown-is-active1");
+    });
+    $(".cd-close").click(function () {
+        $(".cd-dropdown").removeClass("dropdown-is-active1");
+    });
+
+    $(".mobileview").click(function () {
+        $(this).parent().next("ul.cd-secondary-dropdown").slideToggle("slow");
+    });
+
+
+    $(".mobileview").click(function () {
+        $(this).closest(".mobileview").next(".cd-secondary-dropdown").toggleClass("slow");
+    });
+
+    $(document).ready(function () {
+        $('[data-toggle="tooltip"]').tooltip();
+    });
+}

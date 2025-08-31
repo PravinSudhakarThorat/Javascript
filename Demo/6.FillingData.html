@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Stored</title>
+
+     <!-- css -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css">
+     <!-- js -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container-fluid bg-info">
+        <div class="row mt-2 mb-2">
+            <div class="col-12">
+                <h1 class="text-center">DEMO-2 TABLE</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid mb-3">
+        <div class="row">
+            <div class="col-12 m-3">
+                <form action="">
+                    <input type="text" name="username" placeholder="Enter Name"  class="m-5 px-5 py-2">
+                    <input type="number" name="usermobile" placeholder="Enter Mobile" class="m-5 px-5 py-2">
+                    <input type="email" name="useremail" placeholder="Enter Email" class="m-5 px-5 py-2">
+                    <input type="date" name="userdate"  class="m-5 px-5 py-2"><br>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        <div class="row">
+            <div class="col-12 text-center">
+                <button class="btn btn-lg btn-primary mb-5" onclick="addobj()">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid m-2">
+        <div class="row">
+            <div class="col-12">
+                <table border="1" cellspacing="5" cellpadding="5" class="table table-dark text-white table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th>Sr. No.</th>
+                            <th>Name</th>
+                            <th>Mobile</th>
+                            <th>Email</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="addrowshere">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        var users=[];
+        function addobj()
+        {
+            var name=document.getElementsByName('username')[0].value;
+            var mobile=document.getElementsByName('usermobile')[0].value;
+            var email=document.getElementsByName('useremail')[0].value;
+            var date=document.getElementsByName('userdate')[0].value;
+
+            var datastore='no';
+            obj={'name':name,mobile:mobile,"email":email,date:date};
+
+            // if(name!='' && mobile!='' && email!='' && date!='')
+            if(name!='' )
+            {
+                users.push(obj);
+                datastore='yes';
+                console.table(users);
+            }
+            if(datastore=='yes'){
+                document.getElementsByName('username')[0].value='';
+                document.getElementsByName('usermobile')[0].value='';
+                document.getElementsByName('useremail')[0].value='';
+                document.getElementsByName('userdate')[0].value='';
+            }   
+            var rows='';
+            for(i=0; i<users.length;i++)
+            {
+                rows+=`  <tr>
+                                <td>${i+1}</td>
+                                <td>${users[i].name}</td>
+                                <td>${users[i]['mobile']}</td>
+                                <td>${users[i].email}</td>
+                                <td>${users[i]['date']}</td>
+                            </tr>`;
+            }
+            document.getElementById('addrowshere').innerHTML=rows;
+        }
+    </script>      
+</body>
+
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing System - Sale Product</title>
+    <!-- css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css">
+    <!-- js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        .hw {
+            width: 137px;
+        }
+
+        .bgdatatable {
+            background-color: rgb(166, 228, 207);
+        }
+
+        .marge {
+            margin-left: 150px;
+        }
+
+        .line {
+            border-left: 3px solid black;
+            height: 170px;
+            position: absolute;
+            left: 60%;
+            bottom: 60px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-danger py-3">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <ul type="none">
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Setting</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">New Product +</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Add Stock</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Stock +</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Sale</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Modify Sale</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Record</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Payment +</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Office Expense</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Barcode</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">BackUp</li>
+                        <li class="d-inline-block m-2 text-white px-3 py-2 text-uppercase">Welcome Pravin</li>
+                        <li class="d-inline-block m-2 bg-black text-white px-2 py-2">Log Out</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-dark mt-1">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="text-center text-white py-2 font-monospace">Sale Product</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-secondary text-white mt-1 py-2">
+        <div class="container">
+            <div class="row">
+                <div class="col-1">
+                    <h6 class="m-3">Customer Name :</h6>
+                </div>
+                <div class="col-1">
+                    <input type="text" class="mt-3 w-100">
+                </div>
+                <div class="col-1 mb-3 text-center">
+                    <!-- <h1 class="bg-danger border border-dark border-3 mt-1 pb-2 w-100" onclick="dataform()">+</h1> -->
+                    <button type="button" class="btn btn-danger w-100 mt-3 border border-2 display-4"
+                        data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo">+</button>
+
+                </div>
+                <div class="col-1">
+                    <h6 class="pt-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mobile :</h6>
+                </div>
+                <div class="col-2">
+                    <input type="text" class="mt-3 w-100">
+                </div>
+                <div class="col-1">
+                    <h6 class="pt-4"> Prev Dues :</h6>
+                </div>
+                <div class="col-1">
+                    <input type="text" class="mt-3 w-100">
+                </div>
+                <div class="col-1">
+                    <h6 class="pt-4">InnvoiceNo:</h6>
+                </div>
+                <div class="col-1">
+                    <input type="text" class="mt-3 w-100">
+                </div>
+                <div class="col-1">
+                    <h6 class="pt-4">Innvoice_Date:</h6>
+                </div>
+                <div class="col-1">
+                    <input type="date" class="mt-3 w-100">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title bg-danger w-100 text-white px-3 py-2" id="exampleModalLabel">Add New Customer
+                    </h2>
+                    <!-- <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button> -->
+                </div>
+                <div class="modal-body">
+                    <form id="details">
+                        <div>
+                            <label for="recipient-name" class="col-form-label">Customer Type:</label>
+                            <input type="text" disabled placeholder="Customer" class="form-control" id="recipient-name">
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">Customer Name:</label>
+                            <input type="text" class="form-control" id="username" id="recipient-name">
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">Date:</label>
+                            <input type="date" class="form-control" id="recipient-name">
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">Mobile:</label>
+                            <input type="number" class="form-control" id="recipient-name">
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">Address:</label>
+                            <textarea class="form-control" id="message-text"></textarea>
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">GST in No:</label>
+                            <input type="number" class="form-control" id="recipient-name">
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">Adhar No:</label>
+                            <input type="number" class="form-control" id="recipient-name">
+                        </div>
+                        <div>
+                            <label for="message-text" class="col-form-label">Prev Dues:</label>
+                            <input type="number" class="form-control" id="recipient-name">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary">Save</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- <script>
+        let details=document.getElementById('details');
+
+        details.addEventListener('Save',function(event){
+            event.preventDefault()
+
+            let username = document.getElementById('username').value;
+
+            console.log(username);
+
+        })
+    </script> -->
+
+    <div class="mt-1 bgdatatable m-3 py-3">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="px-1">Barcode</th>
+                                <th class="px-1">Product Name</th>
+                                <th class="px-1">CGST</th>
+                                <th class="px-1">SGST</th>
+                                <th class="px-1">Prod Size</th>
+                                <th class="px-1">Available QTA</th>
+                                <th class="px-1">QTA</th>
+                                <th class="px-1">Disc</th>
+                                <th class="px-1">Selling Price</th>
+                                <th class="px-1">Total Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="text" name="barcode" class="hw m-1 mt-4"></td>
+                                <td><input type="text" name="pname" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="cgst" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="sgst" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="psize" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="aqty" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="qty" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="disc" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="sprise" class="hw m-1 mt-4"></td>
+                                <td><input type="number" name="tamount" class="hw m-1 mt-4"></td>
+                            </tr>
+                        </tbody>
+                        <tbody id="showalltime">
+                            <tr>
+                                
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-1 text-center">
+                <button class="btn btn-success" onclick="addobj()">Add</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var users = [];
+        function addobj() {
+            var barcode = document.getElementsByName('barcode')[0].value;
+            var pname = document.getElementsByName('pname')[0].value;
+            var cgst = document.getElementsByName('cgst')[0].value;
+            var sgst = document.getElementsByName('sgst')[0].value;
+            var psize = document.getElementsByName('psize')[0].value;
+            var aqty = document.getElementsByName('aqty')[0].value;
+            var qty = document.getElementsByName('qty')[0].value;
+            var disc = document.getElementsByName('disc')[0].value;
+            var sprise = document.getElementsByName('sprise')[0].value;
+            var tamount = document.getElementsByName('tamount')[0].value;
+
+            var datastore = 'no';
+            obj = { "barcode": barcode, "pname": pname, cgst: cgst, sgst: sgst, psize: psize, aqty: aqty, qty: qty, disc: disc, sprise: sprise, tamount: tamount };
+
+            if (barcode != '') {
+                users.push(obj);
+                datastore = 'yes';
+                console.table(users);
+            }
+            if (datastore == 'yes') {
+
+                barcode = document.getElementsByName('barcode')[0].value = '';
+                pname = document.getElementsByName('pname')[0].value = '';
+                cgst = document.getElementsByName('cgst')[0].value = '';
+                sgst = document.getElementsByName('sgst')[0].value = '';
+                psize = document.getElementsByName('psize')[0].value = '';
+                aqty = document.getElementsByName('aqty')[0].value = '';
+                qty = document.getElementsByName('qty')[0].value = '';
+                disc = document.getElementsByName('disc')[0].value = '';
+                sprise = document.getElementsByName('sprise')[0].value = '';
+                tamount = document.getElementsByName('tamount')[0].value = '';
+
+            }
+            var rows = '';
+            for (i = 0; i < users.length; i++) {
+                rows += `  <tr>
+                                <td>${users[i].barcode}</td>
+                                <td>${users[i]['pname']}</td>
+                                <td>${users[i].cgst}</td>
+                                <td>${users[i]['sgst']}</td>
+                                <td>${users[i]['psize']}</td>
+                                <td>${users[i]['aqty']}</td>
+                                <td>${users[i]['qty']}</td>
+                                <td>${users[i]['disc']}</td>
+                                <td>${users[i]['sprise']}</td>
+                                <td>${users[i]['tamount']}</td>
+                            </tr>`;
+            }
+            // console.log(users);
+            document.getElementById('showalltime').innerHTML = rows;
+        }
+    </script>
+
+
+    <div class="mt-3 px-2">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <table>
+                        <tr>
+                            <th class="m-1">Total Amount :</th>
+                            <td><input id="val1" type="number"></td>
+
+                            <th class="m-1">Disc(Rs) :</th>
+                            <td><input id="val2" type="number"></td>
+
+                            <th class="m-1">Disc(%) :</th>
+                            <td><input id="total" onclick="add()" type="number"></td>
+
+                            <th class="mt-4" style="padding-left: 150px;">Payment Mode :</th>
+                            <td><select>
+                                    <option>Select</option>
+                                    <option>Cash</option>
+                                    <option>Online</option>
+                                </select></td>
+
+                            <th class="m-1" style="padding-left: 30px;">Paid :</th>
+                            <td><input type="text" id="net_total1"></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="col-12 mt-5 marge">
+                    <table>
+                        <tr>
+                            <th class="mt-4">Net Payment :</th>
+                            <td class="mt-4"><input type="number" id="net_total"></td>
+
+                            <th class="mt-4 " style="padding-left: 600px;">Dues :</th>
+                            <td class="mt-4"><input type="number" id="net_total2"></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p class="line"></p>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <button class="btn btn-primary mt-5" style="margin-left: 600px;">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        function add() {
+            let val1 = document.getElementById("val1").value;
+            let val2 = document.getElementById("val2").value;
+
+            let dis1 = val1 * val2/100;
+            let net = val1 - dis1;
+
+            document.getElementById("total").value = dis1;
+            document.getElementById("net_total").value = net;
+            document.getElementById("net_total1").value = net;
+            document.getElementById("net_total2").value = net*2;
+        }
+
+    </script>
+</body>
+
+</html>

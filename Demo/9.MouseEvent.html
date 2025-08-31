@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Event Demos</title>
+</head>
+<body>
+    <img src="/JQuery/Images/f1.png" onclick="moousevent()" id="imgs" style="height: 200px; width:200px;">
+    
+    <script>
+        function moousevent(){
+            document.getElementById('imgs').style.borderRadius='50%';            
+
+            // Multiple Css Attributes
+            // document.getElementById('imgs').setAttribute("style", "background-color: green; border-radius: 50%; height:200px; width:200px;");
+        }
+    </script>
+
+    <div ondblclick="d()" id="box" style="height: 200px; width: 200px; background-color: brown;"></div>
+    <script>
+        function d(){
+            document.getElementById('box').style.border="12px solid black";
+        }
+    </script>
+
+    <div id="op" onmouseover="momo()" onmouseout="momo1()" style="height: 200px; width: 200px; background-color: green; opacity: 0/5;"></div>
+
+    <script>
+        momo = () =>{
+            document.getElementById('op').style.opacity="1";    
+        }
+        momo1 = () => {
+            document.getElementById('op').style.opacity='0.5';
+        }
+    </script>
+</body>
+</html>

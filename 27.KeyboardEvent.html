@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Event</title>
+</head>
+
+<body id="data" onkeypress="keyPress()" onkeydown="keyDown()" onkeyup="keyUp()">
+    <!-- Three event of Keyboard
+    onkeypress, onkeydown, onkeyup -->
+
+    <script>
+        // keyboard cha kontahi key dablyas onkeypress event perform hoto
+        function keyPress() {
+            document.getElementById('data').style.background="red";
+        }
+        // keyboard cha down key dablyas onkeydown event call hoto 
+        function keyDown(){
+            document.getElementById('data').style.background='blue';
+        }
+        // keyboard chi kontihi key dabun dharleli sodlyas onkeyup perform hoto 
+        function keyUp(){
+            document.getElementById('data').style.background='green';
+        }
+    </script>
+
+    <!-- Example  -->
+
+    <input type="number" id="value1" onkeyup="val1()"><br><br>
+    <input type="number" id="value2" onkeyup="val1()"><br><br>
+    <h2 id="total"></h2>
+
+    <script>
+        function val1(){
+            let a=document.getElementById('value1').value;
+            let b=document.getElementById('value2').value;
+
+            let c=Number(a)+Number(b);
+            document.getElementById('total').innerHTML="Total = "+c
+        }
+    </script>
+</body>
+
+</html>
